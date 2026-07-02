@@ -1,0 +1,720 @@
+=================================================
+./REPOSITORY_MANIFEST.md
+Binary file ./REPOSITORY_MANIFEST.md matches
+
+=================================================
+./references/knowledge-index.md
+# ADORA KNOWLEDGE INDEX v1
+# 1. BUSINESS INTELLIGENCE
+## Purpose
+### Documents
+### Responsible Engine
+### Outputs
+# 2. MARKETING KNOWLEDGE
+## Purpose
+### Documents
+### Responsible Engine
+### Outputs
+# 3. PLATFORM INTELLIGENCE
+## Purpose
+### Documents
+### Responsible Engine
+### Outputs
+# 4. CREATIVE INTELLIGENCE
+## Purpose
+### Documents
+### Responsible Engine
+### Outputs
+# 5. GROWTH HEALTH
+## Purpose
+### Documents
+### Responsible Engine
+### Outputs
+# FUTURE MODULES
+# KNOWLEDGE FLOW
+
+=================================================
+./references/google-audit.md
+# Google Ads Audit Checklist
+## Quick Reference
+## Conversion Tracking (25% weight)
+## Wasted Spend / Negatives (20% weight)
+## Account Structure (15% weight)
+## Keywords & Quality Score (15% weight)
+## Ads & Assets (15% weight)
+## Settings & Targeting (10% weight)
+## Performance Max Extended (scored within Ads & Assets)
+## AI Max & Demand Gen (v1.5, scored within Ads & Assets)
+## CTV & Video Tracking (v1.5, scored within Conversion Tracking)
+## Context Notes
+## Bidding & Budget (scored within Settings & Targeting)
+## Quick Wins (Google)
+
+=================================================
+./references/platform-specs.md
+# Platform Creative Specifications
+## Google Ads
+### Responsive Search Ads (RSA)
+### Performance Max Asset Groups
+### YouTube Ad Formats
+### Google Extensions / Assets
+### Ad Strength Scoring
+## Meta Ads
+### Image Specs
+### Video Specs
+### Text Limits
+### Carousel
+### Advantage+ Creative Enhancements
+### Quality Rankings
+## TikTok Ads
+### Video Specs
+### TikTok Safe Zone
+### Smart+ Specs
+## LinkedIn Ads
+### Single Image
+### Video
+### Document Ads
+### Messaging
+### Audience Requirements
+## Microsoft Ads
+### RSA (mirrors Google)
+### Multimedia Ads (unique)
+### Video Ads (v1.5, April 2025+)
+### Microsoft-Unique Extensions
+## Cross-Platform Standards
+### Universal Safe Zone (Vertical Video)
+### Character Normalization
+### Video Encoding Standard
+### Aspect Ratio Master Chart
+
+=================================================
+./references/bidding-stratergies.md
+# Bidding Strategy Decision Trees
+## Google Ads Bidding Decision Engine
+### Strategy Selection Flow
+### Smart Bidding Exploration (Google, 2025+)
+### AI Max for Search (Google, 2025+)
+### Attribution Model (Google)
+### Portfolio Bid Strategies
+### Transition Triggers (Google)
+## Meta Ads Bidding Decision Engine
+### Auction Formula
+### Strategy Selection
+### Andromeda Context
+### CBO vs ABO Decision
+### Learning Phase Rules
+## LinkedIn Ads Bidding
+### Strategy Selection
+## TikTok Ads Bidding
+### Strategy Selection
+### Budget Rules
+## Microsoft Ads Bidding
+### Strategy Selection
+## Apple Ads Bidding
+### Maximize Conversions (GA Feb 26, 2026)
+## Cross-Platform Bidding Red Flags
+
+=================================================
+./references/benchmarks.md
+## Google Ads: Search Benchmarks
+### All Industries Average (WordStream/LocaliQ 2025, 16K campaigns)
+### By Industry (Search)
+### E-commerce Specific (Triple Whale 2025)
+### Smart Bidding & Demand Gen (2025-2026)
+## Meta Ads Benchmarks
+### By Objective (WordStream 2025, 1K campaigns)
+### ROAS Benchmarks
+### CPM by Industry
+### CPC Trend
+### Andromeda & Advantage+ (2025-2026)
+### Creative Fatigue Thresholds
+## LinkedIn Ads Benchmarks
+### CPL by Industry
+### Cost Factors
+## TikTok Ads Benchmarks
+### Format Comparison
+### Spark Ads vs Non-Spark
+### Search Ads & Creative Lifecycle
+### Key Thresholds
+### Smart+ Performance
+## Microsoft Ads Benchmarks
+### LinkedIn Profile Targeting & Copilot
+### Copilot Checkout (January 2026)
+### User Demographics
+## Apple Ads Benchmarks
+### Overall Averages (SplitMetrics 2025)
+### International Markets
+### Category Benchmarks (CPT)
+## ROAS Benchmarks by Industry (Cross-Platform)
+## Landing Page Benchmarks
+## Minimum Viable Ad Budgets
+
+=================================================
+./references/thinking-framework.md
+# The 10-Principle Thinking Framework
+## 1. OBSERVE — External Input
+## 2. OBSERVE — Internal Metacognition
+## 3. LISTEN — Active Receptivity
+## 4. THINK — Critical Processing
+## 5. CONNECT — Associative / Lateral Thinking
+## 6. CONNECT — System Orchestration
+## 7. FEEL — Emotional Intelligence & Intuition
+## 8. ACCEPT — Intellectual Humility
+## 9. CREATE — Generative Output
+## 10. GROW — The Iterative Loop
+## Workflow map
+
+=================================================
+./references/compliance.md
+# Advertising Compliance & Privacy Reference
+## Google Ads Policies
+### Enforcement System: Three-Strike Policy
+### Prohibited Content (Immediate Disapproval)
+### Restricted Categories (Certification Required)
+### Common Disapprovals
+### Recommendations Tab: What to Accept/Reject
+## Meta Ads Policies
+### Special Ad Categories (Restricted Targeting)
+### Enforcement Scale
+### Detailed Targeting Exclusions (Removed)
+### Content Rules
+## LinkedIn Ads Policies
+### Restricted Industries
+### Professional Standards
+## TikTok Ads Policies
+### Platform Requirements
+### Restricted Categories
+### TikTok Shop Policies
+## Microsoft Ads Policies
+### Import Considerations
+### Copilot Placement Policies
+## Privacy Regulations (February 2026)
+### Global Privacy Landscape
+### Key Privacy Facts (2026)
+### Compliance Decision Tree
+### Healthcare-Specific Compliance
+### Financial Services Compliance
+## 2025-2026 Changes
+### Microsoft Consent Mode Deadline
+### Meta Link Clicks Redefinition (Feb 2025)
+### Meta Shops Native Checkout Phase-Out (June-August 2025)
+### Google Call Ads Deprecation
+### Apple Ads Rebrand (April 2025)
+### EU Sponsored Messaging: LinkedIn (Discontinued Jan 2022)
+### Google Enhanced CPC (ECPC): Fully Deprecated (March 2025)
+### Google Rule-Based Attribution Models (Deprecated)
+
+=================================================
+./references/voice-to-style.md
+# Brand Voice to Visual Style Mapping
+## Purpose
+## Axis Mappings
+### 1. formal_casual
+### 2. rational_emotional
+### 3. bold_subtle
+### 4. traditional_innovative
+### 5. friendly_authoritative
+### 6. playful_serious
+## How to Apply
+## Example
+
+=================================================
+./references/meta-audit.md
+# Meta Ads Audit Checklist
+## Quick Reference
+## Pixel / CAPI Health (30% weight)
+## Creative: Diversity & Fatigue (30% weight)
+## Account Structure (20% weight)
+## Audience & Targeting (20% weight)
+## Andromeda & Platform Changes (v1.5)
+## Context Notes
+## Quick Wins (Meta)
+## Special Ad Categories Compliance
+
+=================================================
+./references/budget-allocation.md
+# Budget Allocation & Scaling Framework
+## Platform Selection Matrix by Business Type
+## Budget Distribution Rule: 70/20/10
+## Scaling Decision Tree
+### 20% Rule (Scale Up)
+### 3× Kill Rule (Pause)
+### Decreasing Returns Detection
+### Saturation Signals
+## Marketing Efficiency Ratio (MER)
+## Seasonality Adjustments
+### Q4 (October-December)
+### Q1 (January-March)
+### Q2 (April-June)
+### Q3 (July-September)
+## Incrementality Testing (Geo-Lift)
+### Setup
+### Tools
+### Post-Purchase Surveys
+## Minimum Viable Budgets
+## Cross-Platform Attribution Hierarchy
+
+=================================================
+./references/conversion-tracking.md
+# Conversion Tracking Setup & Requirements
+## Google Ads Conversion Tracking
+### Required Stack
+### Enhanced Conversions
+### Consent Mode v2
+### Attribution
+### Customer Match
+### Conversion Setup Rules
+### Duplicate Detection Accuracy
+## Meta Ads Conversion Tracking
+### Required Stack
+### Event Match Quality (EMQ) Scoring
+### Event Deduplication
+### CAPI Performance Impact
+### Standard Events (Use These, Not Custom)
+### Attribution
+## TikTok Ads Conversion Tracking
+### Required Stack
+### Key Difference: ttclid
+### Learning Phase
+## LinkedIn Ads Conversion Tracking
+### Required Stack
+### Best Practice: Track Full Funnel
+### Attribution
+## Microsoft Ads Conversion Tracking
+### Required Stack
+### Consent Mode
+### Import Validation
+## Apple Ads Conversion Tracking
+### AdAttributionKit & Dual Attribution
+## Cross-Platform Tracking Health Audit
+### Critical Checks (Run for All Platforms)
+### Server-Side Tracking Priority
+### General Note: Incrementality Measurement
+
+=================================================
+./references/brand-dna-template.md
+# Brand DNA Template
+## Purpose
+## JSON Schema
+## Field Reference
+### Voice Axes (1-10 scale)
+### Colors
+### Typography
+### Imagery
+### Aesthetic
+### Screenshots (optional, populated by `/ads dna`)
+## Extraction Guide
+### Pages to scan (in order)
+### CSS extraction targets
+### Voice scoring heuristics
+### Fallback heuristics
+## Usage in Generation Prompts
+
+=================================================
+./references/copy-framekworks.md
+
+=================================================
+./references/scoring-system.md
+# Ad Account Audit Scoring System
+## Check ID Convention
+## Weighted Scoring Algorithm
+## Severity Multipliers
+## Scoring Per Check Item
+## Category Weights by Platform
+### Google Ads
+### Meta Ads
+### LinkedIn Ads
+### TikTok Ads
+### Microsoft Ads
+### Amazon Ads (v1.7 — inline in `skills/ads-amazon/SKILL.md`, not yet in catalog)
+### Apple Ads (v1.7 — inline in `skills/ads-apple/SKILL.md`, not yet in catalog)
+### Attribution + Server-side Tracking (v1.7 — inline in `skills/ads-attribution/SKILL.md` and `skills/ads-server-side-tracking/SKILL.md`)
+## Grading Thresholds
+## Quick Wins Logic
+## Weighting Rationale
+## Cross-Platform Checks (v1.5)
+## Total Check Counts (v1.5)
+## Cross-Platform Aggregate Score
+
+=================================================
+./adora/ARCHITECTURE.md
+
+=================================================
+./adora/docs/product.md
+
+=================================================
+./adora/docs/api-contract.md
+
+=================================================
+./adora/docs/tech-stack.md
+
+=================================================
+./adora/docs/coding-standards.md
+
+=================================================
+./adora/docs/vision.md
+
+=================================================
+./adora/docs/roadmap.md
+
+=================================================
+./adora/docs/deployment.md
+
+=================================================
+./adora/docs/architecture-overview.md
+
+=================================================
+./adora/docs/database-design.md
+
+=================================================
+./adora/README.md
+
+=================================================
+./adora/ROADMAP.md
+
+=================================================
+./adora/knowledge/knowledge-index.md
+
+=================================================
+./adora/knowledge/platforms/google-audit.md
+# Google Ads Audit Checklist
+## Quick Reference
+## Conversion Tracking (25% weight)
+## Wasted Spend / Negatives (20% weight)
+## Account Structure (15% weight)
+## Keywords & Quality Score (15% weight)
+## Ads & Assets (15% weight)
+## Settings & Targeting (10% weight)
+## Performance Max Extended (scored within Ads & Assets)
+## AI Max & Demand Gen (v1.5, scored within Ads & Assets)
+## CTV & Video Tracking (v1.5, scored within Conversion Tracking)
+## Context Notes
+## Bidding & Budget (scored within Settings & Targeting)
+## Quick Wins (Google)
+
+=================================================
+./adora/knowledge/platforms/platform-specs.md
+
+=================================================
+./adora/knowledge/platforms/compliance.md
+# Advertising Compliance & Privacy Reference
+## Google Ads Policies
+### Enforcement System: Three-Strike Policy
+### Prohibited Content (Immediate Disapproval)
+### Restricted Categories (Certification Required)
+### Common Disapprovals
+### Recommendations Tab: What to Accept/Reject
+## Meta Ads Policies
+### Special Ad Categories (Restricted Targeting)
+### Enforcement Scale
+### Detailed Targeting Exclusions (Removed)
+### Content Rules
+## LinkedIn Ads Policies
+### Restricted Industries
+### Professional Standards
+## TikTok Ads Policies
+### Platform Requirements
+### Restricted Categories
+### TikTok Shop Policies
+## Microsoft Ads Policies
+### Import Considerations
+### Copilot Placement Policies
+## Privacy Regulations (February 2026)
+### Global Privacy Landscape
+### Key Privacy Facts (2026)
+### Compliance Decision Tree
+### Healthcare-Specific Compliance
+### Financial Services Compliance
+## 2025-2026 Changes
+### Microsoft Consent Mode Deadline
+### Meta Link Clicks Redefinition (Feb 2025)
+### Meta Shops Native Checkout Phase-Out (June-August 2025)
+### Google Call Ads Deprecation
+### Apple Ads Rebrand (April 2025)
+### EU Sponsored Messaging: LinkedIn (Discontinued Jan 2022)
+### Google Enhanced CPC (ECPC): Fully Deprecated (March 2025)
+### Google Rule-Based Attribution Models (Deprecated)
+
+=================================================
+./adora/knowledge/platforms/meta-audit.md
+# Meta Ads Audit Checklist
+## Quick Reference
+## Pixel / CAPI Health (30% weight)
+## Creative: Diversity & Fatigue (30% weight)
+## Account Structure (20% weight)
+## Audience & Targeting (20% weight)
+## Andromeda & Platform Changes (v1.5)
+## Context Notes
+## Quick Wins (Meta)
+## Special Ad Categories Compliance
+
+=================================================
+./adora/knowledge/platforms/conversion-tracking.md
+# Conversion Tracking Setup & Requirements
+## Google Ads Conversion Tracking
+### Required Stack
+### Enhanced Conversions
+### Consent Mode v2
+### Attribution
+### Customer Match
+### Conversion Setup Rules
+### Duplicate Detection Accuracy
+## Meta Ads Conversion Tracking
+### Required Stack
+### Event Match Quality (EMQ) Scoring
+### Event Deduplication
+### CAPI Performance Impact
+### Standard Events (Use These, Not Custom)
+### Attribution
+## TikTok Ads Conversion Tracking
+### Required Stack
+### Key Difference: ttclid
+### Learning Phase
+## LinkedIn Ads Conversion Tracking
+### Required Stack
+### Best Practice: Track Full Funnel
+### Attribution
+## Microsoft Ads Conversion Tracking
+### Required Stack
+### Consent Mode
+### Import Validation
+## Apple Ads Conversion Tracking
+### AdAttributionKit & Dual Attribution
+## Cross-Platform Tracking Health Audit
+### Critical Checks (Run for All Platforms)
+### Server-Side Tracking Priority
+### General Note: Incrementality Measurement
+
+=================================================
+./adora/knowledge/memory/decision-log.md
+
+=================================================
+./adora/knowledge/memory/knowledge-evolution.md
+
+=================================================
+./adora/knowledge/memory/learning-patterns.md
+
+=================================================
+./adora/knowledge/memory/campaign-memory.md
+
+=================================================
+./adora/knowledge/health/scoring-system.md
+# Ad Account Audit Scoring System
+## Check ID Convention
+## Weighted Scoring Algorithm
+## Severity Multipliers
+## Scoring Per Check Item
+## Category Weights by Platform
+### Google Ads
+### Meta Ads
+### LinkedIn Ads
+### TikTok Ads
+### Microsoft Ads
+### Amazon Ads (v1.7 — inline in `skills/ads-amazon/SKILL.md`, not yet in catalog)
+### Apple Ads (v1.7 — inline in `skills/ads-apple/SKILL.md`, not yet in catalog)
+### Attribution + Server-side Tracking (v1.7 — inline in `skills/ads-attribution/SKILL.md` and `skills/ads-server-side-tracking/SKILL.md`)
+## Grading Thresholds
+## Quick Wins Logic
+## Weighting Rationale
+## Cross-Platform Checks (v1.5)
+## Total Check Counts (v1.5)
+## Cross-Platform Aggregate Score
+
+=================================================
+./adora/knowledge/business/business-dna.md
+
+=================================================
+./adora/knowledge/business/maturity-model.md
+
+=================================================
+./adora/knowledge/business/onboarding.md
+
+=================================================
+./adora/knowledge/business/diagnostics.md
+
+=================================================
+./adora/knowledge/algorithms/growth-blueprint.md
+
+=================================================
+./adora/knowledge/algorithms/growth-health.md
+
+=================================================
+./adora/knowledge/algorithms/business-intelligence.md
+
+=================================================
+./adora/knowledge/algorithms/tracking.md
+
+=================================================
+./adora/knowledge/algorithms/meta-decision.md
+
+=================================================
+./adora/knowledge/algorithms/marketing-decision.md
+
+=================================================
+./adora/knowledge/algorithms/google-decision.md
+
+=================================================
+./adora/knowledge/algorithms/optimization.md
+
+=================================================
+./adora/knowledge/algorithms/diagnostics.md
+
+=================================================
+./adora/knowledge/playbooks/salon.md
+
+=================================================
+./adora/knowledge/playbooks/fashion.md
+
+=================================================
+./adora/knowledge/playbooks/jewelry.md
+
+=================================================
+./adora/knowledge/playbooks/gym.md
+
+=================================================
+./adora/knowledge/playbooks/skincare.md
+
+=================================================
+./adora/knowledge/playbooks/clinic.md
+
+=================================================
+./adora/knowledge/README.md
+
+=================================================
+./adora/knowledge/marketing/bidding-stratergies.md
+# Bidding Strategy Decision Trees
+## Google Ads Bidding Decision Engine
+### Strategy Selection Flow
+### Smart Bidding Exploration (Google, 2025+)
+### AI Max for Search (Google, 2025+)
+### Attribution Model (Google)
+### Portfolio Bid Strategies
+### Transition Triggers (Google)
+## Meta Ads Bidding Decision Engine
+### Auction Formula
+### Strategy Selection
+### Andromeda Context
+### CBO vs ABO Decision
+### Learning Phase Rules
+## LinkedIn Ads Bidding
+### Strategy Selection
+## TikTok Ads Bidding
+### Strategy Selection
+### Budget Rules
+## Microsoft Ads Bidding
+### Strategy Selection
+## Apple Ads Bidding
+### Maximize Conversions (GA Feb 26, 2026)
+## Cross-Platform Bidding Red Flags
+
+=================================================
+./adora/knowledge/marketing/benchmarks.md
+## Google Ads: Search Benchmarks
+### All Industries Average (WordStream/LocaliQ 2025, 16K campaigns)
+### By Industry (Search)
+### E-commerce Specific (Triple Whale 2025)
+### Smart Bidding & Demand Gen (2025-2026)
+## Meta Ads Benchmarks
+### By Objective (WordStream 2025, 1K campaigns)
+### ROAS Benchmarks
+### CPM by Industry
+### CPC Trend
+### Andromeda & Advantage+ (2025-2026)
+### Creative Fatigue Thresholds
+## LinkedIn Ads Benchmarks
+### CPL by Industry
+### Cost Factors
+## TikTok Ads Benchmarks
+### Format Comparison
+### Spark Ads vs Non-Spark
+### Search Ads & Creative Lifecycle
+### Key Thresholds
+### Smart+ Performance
+## Microsoft Ads Benchmarks
+### LinkedIn Profile Targeting & Copilot
+### Copilot Checkout (January 2026)
+### User Demographics
+## Apple Ads Benchmarks
+### Overall Averages (SplitMetrics 2025)
+### International Markets
+### Category Benchmarks (CPT)
+## ROAS Benchmarks by Industry (Cross-Platform)
+## Landing Page Benchmarks
+## Minimum Viable Ad Budgets
+
+=================================================
+./adora/knowledge/marketing/budget-allocations.md
+# Budget Allocation & Scaling Framework
+## Platform Selection Matrix by Business Type
+## Budget Distribution Rule: 70/20/10
+## Scaling Decision Tree
+### 20% Rule (Scale Up)
+### 3× Kill Rule (Pause)
+### Decreasing Returns Detection
+### Saturation Signals
+## Marketing Efficiency Ratio (MER)
+## Seasonality Adjustments
+### Q4 (October-December)
+### Q1 (January-March)
+### Q2 (April-June)
+### Q3 (July-September)
+## Incrementality Testing (Geo-Lift)
+### Setup
+### Tools
+### Post-Purchase Surveys
+## Minimum Viable Budgets
+## Cross-Platform Attribution Hierarchy
+
+=================================================
+./adora/knowledge/marketing/copy-frameworks.md
+# The 10-Principle Thinking Framework
+## 1. OBSERVE — External Input
+## 2. OBSERVE — Internal Metacognition
+## 3. LISTEN — Active Receptivity
+## 4. THINK — Critical Processing
+## 5. CONNECT — Associative / Lateral Thinking
+## 6. CONNECT — System Orchestration
+## 7. FEEL — Emotional Intelligence & Intuition
+## 8. ACCEPT — Intellectual Humility
+## 9. CREATE — Generative Output
+## 10. GROW — The Iterative Loop
+## Workflow map
+
+=================================================
+./adora/knowledge/marketing/thinking-frameworks.md
+# The 10-Principle Thinking Framework
+## 1. OBSERVE — External Input
+## 2. OBSERVE — Internal Metacognition
+## 3. LISTEN — Active Receptivity
+## 4. THINK — Critical Processing
+## 5. CONNECT — Associative / Lateral Thinking
+## 6. CONNECT — System Orchestration
+## 7. FEEL — Emotional Intelligence & Intuition
+## 8. ACCEPT — Intellectual Humility
+## 9. CREATE — Generative Output
+## 10. GROW — The Iterative Loop
+## Workflow map
+
+=================================================
+./adora/knowledge/creative/prompt-patterns.md
+
+=================================================
+./adora/knowledge/creative/voice-to-style.md
+# Brand Voice to Visual Style Mapping
+## Purpose
+## Axis Mappings
+### 1. formal_casual
+### 2. rational_emotional
+### 3. bold_subtle
+### 4. traditional_innovative
+### 5. friendly_authoritative
+### 6. playful_serious
+## How to Apply
+## Example
+
+=================================================
+./adora/knowledge/creative/creative-rules.md
+
+=================================================
+./adora/CLAUDE.md
+

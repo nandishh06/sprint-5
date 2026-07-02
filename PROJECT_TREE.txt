@@ -1,0 +1,130 @@
+.
+├── .DS_Store
+├── CODE_INDEX.txt
+├── KNOWLEDGE_INDEX.txt
+├── PROJECT_TREE.txt
+├── REPOSITORY_MANIFEST.md
+├── adora
+│   ├── .env.example
+│   ├── ARCHITECTURE.md
+│   ├── CLAUDE.md
+│   ├── README.md
+│   ├── ROADMAP.md
+│   ├── backend
+│   │   ├── api
+│   │   ├── app
+│   │   ├── core
+│   │   ├── engines
+│   │   │   ├── business_intelligence
+│   │   │   ├── creative_intelligence
+│   │   │   ├── diagnostics
+│   │   │   ├── execution
+│   │   │   ├── growth_blueprint
+│   │   │   ├── growth_health
+│   │   │   ├── marketing_knowledge
+│   │   │   ├── platform_intelligence
+│   │   │   ├── rule_engine
+│   │   │   └── tracking
+│   │   ├── models
+│   │   ├── repositories
+│   │   ├── schemas
+│   │   ├── services
+│   │   └── utils
+│   ├── docker-compose.yml
+│   ├── docs
+│   │   ├── api-contract.md
+│   │   ├── architecture-overview.md
+│   │   ├── coding-standards.md
+│   │   ├── database-design.md
+│   │   ├── deployment.md
+│   │   ├── product.md
+│   │   ├── roadmap.md
+│   │   ├── tech-stack.md
+│   │   └── vision.md
+│   ├── frontend
+│   ├── knowledge
+│   │   ├── README.md
+│   │   ├── algorithms
+│   │   │   ├── business-intelligence.md
+│   │   │   ├── diagnostics.md
+│   │   │   ├── google-decision.md
+│   │   │   ├── growth-blueprint.md
+│   │   │   ├── growth-health.md
+│   │   │   ├── marketing-decision.md
+│   │   │   ├── meta-decision.md
+│   │   │   ├── optimization.md
+│   │   │   └── tracking.md
+│   │   ├── blueprints
+│   │   │   ├── ecommerce.yaml
+│   │   │   ├── google-search.yaml
+│   │   │   ├── meta-leads.yaml
+│   │   │   └── meta-sales.yaml
+│   │   ├── business
+│   │   │   ├── business-dna.md
+│   │   │   ├── diagnostics.md
+│   │   │   ├── maturity-model.md
+│   │   │   └── onboarding.md
+│   │   ├── creative
+│   │   │   ├── creative-rules.md
+│   │   │   ├── prompt-patterns.md
+│   │   │   └── voice-to-style.md
+│   │   ├── datasets
+│   │   │   ├── benchmark.yaml
+│   │   │   ├── budget-rules.yaml
+│   │   │   ├── compliance-rules.yaml
+│   │   │   ├── creative-rules.yaml
+│   │   │   ├── scoring.yaml
+│   │   │   └── tracking-rules.yaml
+│   │   ├── health
+│   │   │   └── scoring-system.md
+│   │   ├── knowledge-index.md
+│   │   ├── marketing
+│   │   │   ├── benchmarks.md
+│   │   │   ├── bidding-stratergies.md
+│   │   │   ├── budget-allocations.md
+│   │   │   ├── copy-frameworks.md
+│   │   │   └── thinking-frameworks.md
+│   │   ├── memory
+│   │   │   ├── campaign-memory.md
+│   │   │   ├── decision-log.md
+│   │   │   ├── knowledge-evolution.md
+│   │   │   └── learning-patterns.md
+│   │   ├── platforms
+│   │   │   ├── compliance.md
+│   │   │   ├── conversion-tracking.md
+│   │   │   ├── google-audit.md
+│   │   │   ├── meta-audit.md
+│   │   │   └── platform-specs.md
+│   │   ├── playbooks
+│   │   │   ├── clinic.md
+│   │   │   ├── fashion.md
+│   │   │   ├── gym.md
+│   │   │   ├── jewelry.md
+│   │   │   ├── salon.md
+│   │   │   └── skincare.md
+│   │   └── rules
+│   │       ├── compliance.yaml
+│   │       ├── creative.yaml
+│   │       ├── google.yaml
+│   │       ├── growth-health.yaml
+│   │       ├── meta.yaml
+│   │       └── tracking.yaml
+│   ├── scripts
+│   └── tests
+└── references
+    ├── benchmarks.md
+    ├── bidding-stratergies.md
+    ├── brand-dna-template.md
+    ├── budget-allocation.md
+    ├── compliance.md
+    ├── conversion-tracking.md
+    ├── copy-framekworks.md
+    ├── google-audit.md
+    ├── knowledge-index.md
+    ├── meta-audit.md
+    ├── platform-specs.md
+    ├── scoring-system.md
+    ├── thinking-framework.md
+    └── voice-to-style.md
+
+22 directories, 106 files

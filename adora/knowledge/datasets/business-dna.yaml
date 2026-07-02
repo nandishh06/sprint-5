@@ -1,0 +1,236 @@
+# Business DNA Knowledge Base
+# Defines industry-specific profiles for Business Intelligence generation.
+# Loaded by KnowledgeRegistry at runtime.
+
+industries:
+  fashion:
+    sub_industries:
+      streetwear:
+        keywords: ["streetwear", "urban", "hype", "sneaker"]
+      luxury:
+        keywords: ["luxury", "premium", "designer", "high-end", "couture"]
+      sustainable:
+        keywords: ["sustainable", "eco", "organic", "ethical", "green"]
+      athleisure:
+        keywords: ["athleisure", "activewear", "sportswear", "yoga"]
+      vintage:
+        keywords: ["vintage", "retro", "thrift", "second-hand"]
+      accessories:
+        keywords: ["accessories", "bags", "jewelry", "watches", "belts"]
+    communication_style: "visual and aspirational"
+    brand_voice: "stylish and trend-aware"
+    audience_type: "B2C"
+    audience_intent: "browsing to purchase"
+    age_range: "18-35"
+    strengths:
+      - "Visual brand potential"
+      - "Trend-driven appeal"
+    weaknesses: []
+    buying_motivation: "Self-expression and staying on-trend"
+    buying_behaviour: "Impulse-driven, visual discovery, seasonal shopping"
+    preferred_platforms: ["instagram", "pinterest", "tiktok"]
+    pain_points:
+      - "Finding clothes that fit personal style"
+      - "Keeping up with trends on a budget"
+
+  jewelry:
+    sub_industries:
+      fine_jewelry:
+        keywords: ["fine", "diamond", "gold", "platinum", "precious"]
+      fashion_jewelry:
+        keywords: ["fashion", "costume", "trendy", "affordable"]
+      handmade:
+        keywords: ["handmade", "artisan", "craft", "unique", "bespoke"]
+      wedding:
+        keywords: ["wedding", "engagement", "bridal", "ring", "band"]
+    communication_style: "emotional and prestige-driven"
+    brand_voice: "elegant and aspirational"
+    audience_type: "B2C"
+    audience_intent: "high intent (gift/milestone)"
+    age_range: "25-55"
+    strengths:
+      - "High perceived value"
+      - "Gift market potential"
+    weaknesses: []
+    buying_motivation: "Celebrating milestones and self-gifting"
+    buying_behaviour: "Research-heavy, milestone-driven, considers reviews"
+    preferred_platforms: ["instagram", "pinterest", "facebook"]
+    pain_points:
+      - "Finding unique pieces"
+      - "Concerns about quality and authenticity"
+
+  skincare:
+    sub_industries:
+      organic:
+        keywords: ["organic", "natural", "clean", "green", "botanical"]
+      clinical:
+        keywords: ["clinical", "dermatologist", "medical", "professional"]
+      luxury:
+        keywords: ["luxury", "premium", "high-end", "exclusive"]
+      k-beauty:
+        keywords: ["k-beauty", "korean", "glass skin", "essence"]
+      men:
+        keywords: ["men", "male", "beard", "shaving"]
+    communication_style: "educational and benefit-focused"
+    brand_voice: "knowledgeable and caring"
+    audience_type: "B2C"
+    audience_intent: "problem-solving to purchase"
+    age_range: "20-45"
+    strengths:
+      - "Recurring purchase potential"
+      - "Educational content opportunities"
+    weaknesses: []
+    buying_motivation: "Achieving healthy, glowing skin"
+    buying_behaviour: "Research-oriented, loyal to effective brands, routine-driven"
+    preferred_platforms: ["instagram", "tiktok", "youtube"]
+    pain_points:
+      - "Confusion about which products work"
+      - "Dealing with specific skin concerns"
+
+  beauty:
+    sub_industries:
+      makeup:
+        keywords: ["makeup", "cosmetics", "foundation", "lipstick"]
+      haircare:
+        keywords: ["hair", "shampoo", "conditioner", "styling"]
+      nail:
+        keywords: ["nail", "manicure", "pedicure", "gel"]
+      fragrance:
+        keywords: ["fragrance", "perfume", "cologne", "scent"]
+    communication_style: "inspirational and trend-driven"
+    brand_voice: "creative and confident"
+    audience_type: "B2C"
+    audience_intent: "exploratory to purchase"
+    age_range: "18-40"
+    strengths:
+      - "Visual content opportunities"
+      - "Social media friendly"
+    weaknesses: []
+    buying_motivation: "Enhancing natural beauty and confidence"
+    buying_behaviour: "Trend-following, influenced by reviews and tutorials"
+    preferred_platforms: ["instagram", "tiktok", "youtube"]
+    pain_points:
+      - "Finding the right products"
+      - "Time-consuming beauty routines"
+
+  salon:
+    sub_industries:
+      hair_salon:
+        keywords: ["hair", "styling", "cut", "color", "blowout"]
+      nail_salon:
+        keywords: ["nail", "manicure", "pedicure", "acrylic"]
+      barbershop:
+        keywords: ["barber", "men", "beard", "shave", "fade"]
+      spa:
+        keywords: ["spa", "massage", "facial", "wellness", "relaxation"]
+    communication_style: "friendly and results-oriented"
+    brand_voice: "warm and welcoming"
+    audience_type: "B2C"
+    audience_intent: "high intent (booking)"
+    age_range: "20-55"
+    strengths:
+      - "Local recurring customers"
+      - "Referral potential"
+    weaknesses:
+      - "High dependency on location"
+      - "Appointment cancellations impact revenue"
+    buying_motivation: "Looking and feeling their best"
+    buying_behaviour: "Loyalty-driven, appointment-based, referral-influenced"
+    preferred_platforms: ["instagram", "facebook", "google"]
+    pain_points:
+      - "Finding a stylist who understands their needs"
+      - "Inconsistent results"
+
+  clinic:
+    sub_industries:
+      dental:
+        keywords: ["dental", "dentist", "teeth", "smile", "orthodontic"]
+      aesthetic:
+        keywords: ["aesthetic", "cosmetic", "botox", "filler", "laser"]
+      wellness:
+        keywords: ["wellness", "health", "holistic", "nutrition"]
+      medical:
+        keywords: ["medical", "clinic", "doctor", "healthcare", "primary"]
+    communication_style: "professional and trust-building"
+    brand_voice: "professional and reassuring"
+    audience_type: "B2C"
+    audience_intent: "high intent (appointment)"
+    age_range: "25-60"
+    strengths:
+      - "High trust requirement met"
+      - "Professional authority"
+    weaknesses:
+      - "Regulatory compliance requirements"
+      - "Longer sales cycle for consultations"
+    buying_motivation: "Improving health and well-being"
+    buying_behaviour: "Trust-driven, consultation-first, reviews-critical"
+    preferred_platforms: ["google", "facebook", "instagram"]
+    pain_points:
+      - "Finding trusted healthcare providers"
+      - "Navigating treatment options"
+
+  gym:
+    sub_industries:
+      fitness:
+        keywords: ["fitness", "gym", "workout", "training", "exercise"]
+      yoga:
+        keywords: ["yoga", "pilates", "meditation", "mindfulness"]
+      crossfit:
+        keywords: ["crossfit", "hiit", "functional", "bootcamp"]
+      personal_training:
+        keywords: ["personal training", "coach", "one-on-one"]
+      boutique:
+        keywords: ["boutique", "studio", "cycle", "barre", "pilates"]
+    communication_style: "motivational and community-driven"
+    brand_voice: "energetic and empowering"
+    audience_type: "B2C"
+    audience_intent: "consideration to commitment"
+    age_range: "18-45"
+    strengths:
+      - "Community building potential"
+      - "Recurring revenue model"
+    weaknesses:
+      - "Seasonal membership fluctuations"
+      - "High churn rate common"
+    buying_motivation: "Achieving fitness goals and feeling healthier"
+    buying_behaviour: "Commitment-phased, trial-oriented, community-influenced"
+    preferred_platforms: ["instagram", "facebook", "tiktok"]
+    pain_points:
+      - "Staying motivated"
+      - "Finding time to work out"
+
+  local_service:
+    sub_industries:
+      cleaning:
+        keywords: ["cleaning", "maid", "janitorial", "housekeeping"]
+      plumbing:
+        keywords: ["plumbing", "plumber", "pipe", "drain"]
+      electrical:
+        keywords: ["electrical", "electrician", "wiring", "circuit"]
+      landscaping:
+        keywords: ["landscaping", "lawn", "garden", "tree"]
+      hvac:
+        keywords: ["hvac", "heating", "cooling", "ac", "furnace"]
+      moving:
+        keywords: ["moving", "mover", "relocation", "storage"]
+      pet:
+        keywords: ["pet", "dog", "cat", "grooming", "veterinary"]
+      photography:
+        keywords: ["photography", "photographer", "photo", "videography"]
+    communication_style: "trustworthy and solution-oriented"
+    brand_voice: "reliable and approachable"
+    audience_type: "B2C"
+    audience_intent: "high intent (urgent need)"
+    age_range: "25-65"
+    strengths:
+      - "Local market dominance potential"
+      - "High intent customers"
+    weaknesses:
+      - "Local competition may be intense"
+      - "Seasonal demand fluctuations possible"
+    buying_motivation: "Solving an immediate problem or need"
+    buying_behaviour: "Urgency-driven, price-sensitive, review-dependent"
+    preferred_platforms: ["google", "facebook", "nextdoor"]
+    pain_points:
+      - "Finding reliable service providers"
+      - "Getting fair pricing"
